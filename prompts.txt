@@ -1,0 +1,50 @@
+PROMPTS LOG - DATA ENGINEER CHALLENGE
+Candidato: Josué Petriciolet
+Modelo de IA: Gemini 3 Flash
+
+Este documento registra la secuencia de interacción con la IA para la resolución del reto técnico, destacando el proceso de optimización y profesionalización del código.
+
+---
+
+BLOQUE 1: LÓGICA ETL Y PROCESAMIENTO
+1. "Ayúdame a optimizar este script en Python que esta leyendo un JSON de eventos y genera métricas diarias. Necesito optimizar el procesamiento usando estructuras de datos eficientes (como diccionarios anidados o defaultdict) para calcular usuarios únicos, búsquedas exitosas y compras en una sola pasada, guardando el resultado en un CSV."
+   - Objetivo: Establecer una lógica de transformación de alto rendimiento y escalable.
+   
+2. "Optimiza el código para que no use rutas absolutas de mi computadora y sea portátil."
+   - Objetivo: Eliminar dependencias del entorno local (Hardcoding).
+
+3. "Refina la lógica de limpieza de datos para que el proceso ETL sea el 'Single Source of Truth' (SSOT), asegurando que las métricas finales sean consistentes y estén listas para ser consumidas por una API."
+   - Objetivo: Garantizar la integridad y calidad de los datos procesados.
+
+---
+
+BLOQUE 2: API Y ENTREGA DE DATOS
+4. "Tengo dudas sobre cómo conectar eficientemente el CSV procesado con una API en FastAPI. Ayúdame a optimizar el endpoint para que reciba la fecha como parámetro de búsqueda, valide el formato y extraiga los datos específicos de manera rápida sin cargar archivos innecesarios en memoria."
+   - Objetivo: Refinar la capa de entrega de datos y asegurar un consumo eficiente de las métricas.
+
+5. "En caso de que un usuario consulte una fecha que no existe en el dataset, ¿cuál es la mejor práctica para manejar ese error? Ayúdame a implementar una excepción HTTP 404 que sea clara para el usuario final."
+   - Objetivo: Implementar estándares profesionales de manejo de errores y mejorar la robustez de la API.
+
+---
+
+BLOQUE 3: DOCKERIZACIÓN Y AUTOMATIZACIÓN (DEVOPS)
+6. "Tengo el proyecto listo, pero quiero estandarizar el entorno para que sea agnóstico al sistema operativo. Ayúdame a estructurar un Dockerfile profesional que gestione las dependencias de Python y configure el directorio de trabajo correctamente."
+   - Objetivo: Garantizar la reproducibilidad del proyecto mediante contenedores.
+
+7. "Al intentar correr Docker en mi Mac, me enfrento a un conflicto de arquitectura (linux/amd64). ¿Cómo puedo configurar la plataforma en el build y qué papel juega Rosetta 2 para asegurar que la imagen sea compatible?"
+   - Objetivo: Troubleshooting de arquitectura ARM64 y optimización de virtualización en Apple Silicon.
+
+8. "Quiero que el contenedor sea autónomo: ¿Cómo puedo orquestar el Dockerfile para que, al encenderse, ejecute automáticamente el script de transformación (ETL) y una vez generado el CSV, levante el servidor de la API?"
+   - Objetivo: Automatización del pipeline de datos y orquestación de servicios dentro del contenedor.
+
+---
+
+BLOQUE 4: CALIDAD DE SOFTWARE Y DOCUMENTACIÓN ESTRATÉGICA
+9. "Ayúdame a estructurar un README profesional que no solo explique cómo correr el código, sino que detalle la arquitectura del proyecto: desde el flujo del pipeline ETL y la creación del Single Source of Truth, hasta la exposición de métricas vía API y la portabilidad mediante Docker."
+    - Objetivo: Comunicar de forma efectiva el valor técnico y la robustez de la solución.
+
+10. "Para garantizar una entrega limpia, ¿qué archivos y carpetas del entorno de desarrollo (como venv o __pycache__) deben excluirse? Ayúdame a definir las exclusiones necesarias para que el destinatario reciba solo los artefactos esenciales del proyecto."
+    - Objetivo: Aplicar estándares de limpieza de código y gestión de dependencias profesionales.
+
+11. "Refine la documentación del proyecto para resaltar decisiones de diseño clave, como el uso de rutas relativas y la gestión de errores HTTP, demostrando que la solución es escalable y está lista para producción."
+    - Objetivo: Consolidar el perfil técnico mediante una narrativa de ingeniería de datos sólida.
