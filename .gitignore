@@ -1,0 +1,20 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# --- Datos y Logs (Single Source of Truth) ---
+# Ignorar los resultados procesados
+analytics_metrics.csv
+etl_process.log
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Docker ---
+#  archivos temporales de Docker
+.docker/
